@@ -24,6 +24,56 @@
 | <!-- e.g., Can't forecast capacity needs --> | Medium | Monthly | <!-- Staffing issues --> |
 | <!-- e.g., No trend analysis for process improvement --> | Medium | Quarterly | <!-- Strategic planning challenges --> |
 
+# Pain Points Synthesis 
+
+## Step 1: Gather Pain Points
+- Look at the analysis tables for Requesters and Agents.  
+- Write each pain point on a sticky note or in a digital list.  
+- Include any evidence or examples to remember why it matters.
+
+## Step 2: Group Related Pain Points (Affinity Mapping)
+- Review all your pain points and **look for similarities**.  
+- Group similar pain points together.  
+- Each group will become a **theme**.  
+
+**Example:**  
+- “Don’t know status” + “Don’t know expected resolution time” → Theme: Visibility  
+- “Requests scattered across channels” + “Missing context requires back-and-forth” → Theme: Communication  
+
+
+## Step 3: Name Your Themes
+- Give each group a **short, clear name** (1–3 words if possible).  
+- Write a one-sentence **description** explaining the theme.  
+
+**Example Table:**
+| Theme | Description |
+|-------|-------------|
+| Visibility | Users and agents don’t have a clear view of request status or expected resolution time. |
+| Communication | Requests come from multiple channels, causing missing context and extra back-and-forth. |
+| Prioritization | Agents are unclear which requests are urgent or high-priority. |
+
+
+## Step 4: Map Themes to Features
+- Decide which features could solve each theme:  
+  - **Core Feature:** Must-have to fix the problem  
+  - **Secondary Feature:** Nice-to-have, improves usability  
+  - **Out of Scope:** Not part of this project  
+
+**Example Table:**
+| Theme | Core Feature | Secondary Feature | Out of Scope |
+|-------|--------------|-----------------|-------------|
+| Visibility | Dashboard showing all requests with status and priority | Email notifications for updates | Historical analytics beyond 6 months |
+| Communication | Centralized request form capturing all necessary context | Inline chat between requester and agent | Integration with external chat apps |
+| Prioritization | Automatic priority flags for urgent requests | Manual override for edge cases | AI-based SLA predictions |
+
+
+## Step 5: Review & Refine
+- Make sure each theme **connects to real pain points** from your analysis.  
+- Check that features are **specific and actionable**.  
+- Use this synthesis to guide your **design decisions** or proposals.
+- Have a deliverable of this thematic work to showcase
+
+
 ---
 
 ## User Journey Pain Points
